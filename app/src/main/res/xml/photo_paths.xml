@@ -1,0 +1,6 @@
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="photos" path="photos/" />
+    <cache-path name="captures" path="camera-captures/" />
+    <cache-path name="backups" path="outgoing-backups/" />
+    <cache-path name="previews" path="list-previews/" />
+</paths>

@@ -1,0 +1,6 @@
+{
+  "toolsRoot": "D:/DevTools/VarastoTasku/toolchain",
+  "ownToolsRoot": "D:/DevTools/VarastoTasku",
+  "buildRoot": "D:/Build/VarastoTasku",
+  "bundletoolJar": "D:/DevTools/VarastoTasku/bundletool/bundletool-all-1.18.3.jar"
+}
